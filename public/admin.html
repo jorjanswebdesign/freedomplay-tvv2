@@ -1,0 +1,8 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>CMS — Freedom Auto</title><link rel=stylesheet href=/css/style.css></head><body><main class=card><h1>CMS Login</h1>
+<div class=tabs><button id=tabPass class=active>Password</button><button id=tabMpin>MPIN</button></div>
+<form id=loginForm><label id=passWrap>Admin Password<input type=password id=password autocomplete=current-password></label>
+<label id=mpinWrap hidden>MPIN (4-6 digits)<input id=mpin inputmode=numeric pattern='[0-9]{4,6}' maxlength=6 type=password autocomplete=one-time-code placeholder='••••'></label>
+<button>Login</button></form>
+<section id=editor hidden><h2>Videos</h2><div id=rows></div><button id=addBtn type=button>+ Add Video</button>
+<button id=saveBtn>Save & Publish to GitHub</button><button id=logout type=button>Logout</button></section>
+<p id=status></p><a href=/>← Back</a></main><script src=/js/admin.js></script></body></html>

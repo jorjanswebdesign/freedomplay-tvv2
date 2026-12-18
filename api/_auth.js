@@ -1,0 +1,1 @@
+const crypto=require('crypto');const sign=()=>crypto.createHmac('sha256',process.env.ADMIN_SESSION_SECRET||'').update('admin').digest('hex');module.exports={sign,ok:req=>(req.headers.authorization||'')==='Bearer '+sign()};
